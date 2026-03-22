@@ -17,7 +17,9 @@ The backend is a FastAPI app, the frontend is a mobile-first Next.js app styled 
 
 ## How the engine works
 
-The core idea from the task description is that the requested loan amount doesn't actually drive the decision. The spec puts it well:
+Please find the core function at [./api/decision_engine.py](./api/decision_engine.py)
+
+The main idea from the task description is that the requested loan amount doesn't actually drive the decision. The spec puts it well:
 
 > if a person applies for 4000 €, but we determine that we would approve a larger sum then the result should be the maximum sum which we would approve. Also, in reverse, if a person applies for 4000 € and we would not approve it then we want to return the largest sum which we would approve, for example 2500 €
 
