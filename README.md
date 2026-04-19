@@ -70,6 +70,11 @@ Also, I initially thought there could be a problem when some super rich client a
 
 ## One thing I'd improve about the assignment
 
+![thoughts](./thoughts.png)
+
+My thoughts (to be discussed during the interview)
+
+
 The current scoring formula `(credit_modifier / loan_amount) * loan_period >= 1` rearranges trivially to `loan_amount <= credit_modifier * loan_period`, which means the maximum approvable amount is derivable in O(1) with no real algorithmic thinking required. I'd make the scoring non-linear - for example, introduce a risk curve where the credit score depends on the ratio of loan amount to period in a non-monotonic way, or add multiple constraints that need to be satisfied simultaneously (e.g. monthly payment burden relative to estimated income segment). This would turn the "find the maximum approvable amount" problem into an actual optimization or binary search problem, which may be more interesting. 
 
 And also I will be willing to make a short video overview of my solution is requested.
